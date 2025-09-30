@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Boilerplate.Application", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Boilerplate.Infrastructure", "src\Boilerplate.Infrastructure\Boilerplate.Infrastructure.csproj", "{B701D1E8-6277-469B-A85D-19C110042B88}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Boilerplate.Shared", "src\Boilerplate.Shared\Boilerplate.Shared.csproj", "{CC111623-8E31-47D3-B1CC-8F09CE9AC53F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -38,11 +40,16 @@ Global
 		{B701D1E8-6277-469B-A85D-19C110042B88}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B701D1E8-6277-469B-A85D-19C110042B88}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B701D1E8-6277-469B-A85D-19C110042B88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC111623-8E31-47D3-B1CC-8F09CE9AC53F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC111623-8E31-47D3-B1CC-8F09CE9AC53F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC111623-8E31-47D3-B1CC-8F09CE9AC53F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC111623-8E31-47D3-B1CC-8F09CE9AC53F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{2895E61C-8439-4C23-8986-090B4EFF18B2} = {980F5C3E-56D5-4AF6-B0A1-3F0E2B776571}
 		{326EB2CF-C0B5-4785-9426-20D8884D304F} = {980F5C3E-56D5-4AF6-B0A1-3F0E2B776571}
 		{5B571D10-3E4E-4652-A6F4-2D0F118057B3} = {980F5C3E-56D5-4AF6-B0A1-3F0E2B776571}
 		{B701D1E8-6277-469B-A85D-19C110042B88} = {980F5C3E-56D5-4AF6-B0A1-3F0E2B776571}
+		{CC111623-8E31-47D3-B1CC-8F09CE9AC53F} = {980F5C3E-56D5-4AF6-B0A1-3F0E2B776571}
 	EndGlobalSection
 EndGlobal
