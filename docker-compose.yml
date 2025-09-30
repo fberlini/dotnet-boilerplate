@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17.6
+    container_name: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: postgresuser
+      POSTGRES_PASSWORD: postgrespass
+      POSTGRES_DB: postgresdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./.docker/postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
